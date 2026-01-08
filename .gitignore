@@ -1,0 +1,27 @@
+# Security
+include/private_auth.h
+.env
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python Virtual Environments
+.venv/
+__pycache__/
+*.pyc
+
+# Metadata and Logs
+digest.txt
+codebase_context.xml
+.logs/
+
+# IDE and Tooling
+.vscode/
+.cache/
+.clangd/
+compile_commands.json
+
+# OS specific
+.DS_Store
